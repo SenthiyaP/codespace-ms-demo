@@ -1,0 +1,9 @@
+{
+    "name": "Sprint Boot Microservices",
+    "image": "mcr.microsoft.com/devcontainers/java:17",
+    "features": {
+        "ghcr.io/devcontainers-extra/features/maven:1":{} 
+    },
+    "forwardPorts": [8081,8082],
+    "postCreateCommand": "mvn -q -DskipTests install || true"
+}
